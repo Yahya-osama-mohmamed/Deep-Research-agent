@@ -89,10 +89,3 @@ Contributions welcome! Fork, clone, and PR. Please:
 
 ---
 
-## License
-MIT (or your preferred license)
-
----
-
-## Contact
-Created by [Your Name Here]. For questions, open an issue on GitHub or contact via email.
